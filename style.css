@@ -1,0 +1,657 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+                                                 
+
+header{
+    /* border: 2px solid; */
+    height: 125vh;
+    background-image: url(./images/bg-image.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+nav{
+    /* border:2px solid blue; */
+    /* padding-block: .7rem; */
+    position: fixed;
+    z-index: 1;
+    width: 100%;
+}
+.genlayout {
+    max-width: 1000px;
+    margin: auto;
+}
+.innerNav {
+padding-block: 0.7rem;
+background-color: #f6ebda;
+padding-inline: 1rem;
+border-radius: 25px;
+}
+.innerNav,
+.navRight {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.innerNav >img{
+    width: 100px;
+}
+.hamburger, #toggle{
+    display: none;
+}
+.navRight{
+    width: 500px;
+}
+.navItems, .search{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.navItems > a{
+    color: #000;
+    text-transform: capitalize;
+    text-decoration: none;
+    font-size: 13px;
+}
+.navItems > a:first-child {
+    color: #ff902a;
+}
+.searchInputContainer{
+    background-color: #fff;
+    border-radius: 25px;
+    padding-left: .5rem;
+    width: 150px;
+    display: flex;
+    align-items: center;
+}
+.searchInputContainer > input{
+    padding: .3rem;
+    border-radius: 25px;
+    border: none;
+    outline: none;
+    background-color: transparent;
+}
+.searchInputContainer > input::placeholder{
+    font-size: 10px;
+    text-transform: capitalize;
+}
+.search > img{
+    width: 23px;
+} 
+.hero {
+    padding-top: 5rem;
+    display: flex;
+    align-items: center;
+}
+.heroContent {
+    flex: 1;
+}
+.heroContent > h1 {
+    width: 350px;
+    line-height: 3rem;
+    font-size: 2.5rem;
+}
+.heroContent > p {
+    width: 280px;
+    margin-block: 1rem;
+}
+.btn_btn {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+.btn_btn > button {
+    background-color: #2f2105;
+    color: #fff;
+    padding: 0.5rem 1.5rem;
+    border-radius: 25px;
+    border: none;
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.btn_btn >button > span {
+    background-color: #ff902a;
+    width: 20px;
+    height: 20px;
+    border-radius: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.btn_btn >a {
+    text-decoration: none;
+    color: #ff902a;
+    font-weight: 700;
+    font-size: 13px;
+}
+.heroImg {
+    flex: 1;
+}
+.heroImg > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.cards > img {
+    width: 1000px;
+    /* margin-top: -90px; */
+    
+
+    
+}
+.cards {
+    /* background-color: #fff; */
+    position: relative;
+    border-radius: 20px;
+    padding: 8rem;
+    /* width: 30%; */
+    height: 55vh;
+    /* border: 2px solid; */
+    background-image: url(./images/Rectangle\ 2.png);
+    margin-top: -80px;
+    /* border: 2px solid; */
+    display: flex;
+    /* justify-content: space-between; */
+     /* grid-template-columns: repeat(3, 1fr); */
+     /* margin-top: -160px; */
+     flex: 1;
+     gap: 2rem;
+     /* margin-right: 40px; */
+     background-size: cover;
+     /* justify-content: space-between; */
+     
+    
+}
+.btn_btn > h1 {
+    margin-top: 340px;
+    position: absolute;
+    left: 200px;
+    font-weight: 10px;
+    font-size: 15px;
+    width: 250px;
+    
+}
+.crd1 {
+    border: 2px solid;
+    margin-top: -190px;
+    height: 48vh;
+    width: 250px;
+    background-color: #fff;
+    /* border-radius: 10px; */
+    border-color: #f1f1f1;
+     box-shadow: .2rem .2rem 25px #f1f1f1;
+    
+}
+.crd1  img {
+    width: 225px;
+    margin-left: 8px;
+    margin-top: 10px;
+    
+}
+.Card > span {
+    background-color: #fff;
+    padding: .2rem .6rem;
+    border: 4px solid #f1f1f1;
+    border-radius: 15px;
+    position: absolute;
+    font-size: 13px;
+    font-weight: 800;
+    top: -2.8rem;
+    left: 9.4rem;
+
+}
+.Card > img {
+    margin-top: -200px;
+}
+.crd2 {
+    border: 2px solid;
+    margin-top: -190px;
+    height: 48vh;
+    width: 250px;
+    background-color: #fff;
+    /* border-radius: 10px; */
+    border-color: #f1f1f1;
+     box-shadow: .2rem .2rem 25px #f1f1f1;
+    
+}
+.crd2 img {
+    width: 225px;
+    margin-left: 8px;
+    margin-top: 10px;
+    
+}
+.Card2 > span {
+    background-color: #fff;
+    padding: .2rem .6rem;
+    border: 4px solid #f1f1f1;
+    border-radius: 15px;
+    position: absolute;
+    font-size: 13px;
+    font-weight: 800;
+    top: -2.7rem;
+    left: 27rem;
+
+}
+.crd3 {
+    border: 2px solid;
+    margin-top: -190px;
+    height: 48vh;
+    width: 250px;
+    background-color: #fff;
+    /* border-radius: 10px; */
+    border-color: #f1f1f1;
+     box-shadow: .2rem .2rem 25px #f1f1f1;
+    
+}
+.crd3  img {
+    width: 225px;
+    margin-left: 8px;
+    margin-top: 10px;
+    
+}
+.Card3 > span {
+    background-color: #fff;
+    padding: .2rem .6rem;
+    border: 4px solid #f1f1f1;
+    border-radius: 15px;
+    position: absolute;
+    font-size: 13px;
+    font-weight: 800;
+    top: -2.7rem;
+    left: 44.5rem;
+
+}
+.Hotcold {
+    display: flex;
+    justify-content: space-evenly;
+    /* text-decoration: #FFD28F; */
+    
+}
+.Hot{
+    border: 2px solid #FFD28F;
+    width: 64px;
+    height: 32px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 7px;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+}
+.cold {
+    border: 2px solid #FFD28F;
+       width: 64px;
+    height: 32px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 7px;
+    border-radius: 10px;
+     font-size: 16px;
+    font-weight: 600;
+}
+.Hotcold >img {
+    height: 30px;
+    width: 30px;
+}
+.delivery {
+    display: flex;
+    justify-content: space-between;
+}
+.coffee,.foodtruck,.coffeecup > h6 {
+    font-weight: 200;
+    margin-left: 8px;
+}
+.coffee > h6 {
+       font-weight: 200;
+    width: 150px;
+}
+.foodtruck > h6 {
+       font-weight: 200;
+    margin-left: 8px;
+}
+.about {
+display: flex;
+margin-top: 150px;
+background-image: url(./images/Rectangle\ 10.png);
+height: 100vh;
+}
+.img {
+margin-top: -85px;
+margin-left: 200px;
+border: 2px solid;
+border-color: white;
+ box-shadow: .2rem .2rem 25px #f1f1f1;
+border-radius: 10px;
+
+}
+.aboutus {
+    margin-left: 80px;
+    margin-bottom:300px ;
+    /* margin-right: 100px; */
+}
+.aboutus > h2 {
+    margin-bottom: 5px;
+    
+}
+.aboutus > h3 {
+        margin-top: 30px;}
+
+        .aboutus > h6 {
+    margin-top: 30px;
+font-weight: 100;}
+    .aboutus > button {
+    margin-top: 30px;
+border-radius: 20px;
+background-color: black;
+width: 140px;
+height: 5vh;}
+.About {
+    display: flex;
+    margin-top: 70px;
+}
+.text {
+    background-image: url(./images/Rectangle\ 10\ \(2\).png);
+    width: 800px;
+    height: 70vh;
+    
+    
+}
+.card > img{
+    width: 500px;
+    background-color: #f1f1f1;
+    margin-top: 90px;
+}
+.text >h6 {
+    font-weight: 100;
+    /* width: 170px; */
+    font-size: small;
+    /* max-width: 1000px; */
+    /* margin: auto; */
+    font-weight: 100;
+}
+.h1text {
+    margin: auto;
+    margin-top: 120px;
+    margin-left: 150px;
+}
+.card {
+    position: absolute;
+    right: 50px;
+    /* width: 500px; */
+    
+}
+.card > img {
+    width: 670px;
+}
+.subscribe {
+    margin-top: 50px;
+    background-image: url(./images/unsplash_ftA71vetxuo.png);
+    height: 50vh;
+    border: 2px solid;
+    border-radius: 10px;
+
+}
+.subscribe > h1{
+    color: #f1f1f1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 90px;
+}
+.email {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 30px;
+    border: 2px solid;
+    outline: 1;
+    border-radius: 20px;
+    width: 350px;
+    margin-left: 300px;
+    border-color: white;
+    background-color: white;
+    
+}
+.email > input {
+    border: none;
+    width: 200px;
+    height: 4.5vh;
+    
+}
+.email > button {
+    border: 2px solid;
+    border-radius: 20px;
+    width: 80px;
+    height: 4.5vh;
+    background-color: #2F2105;
+    color: white;
+    margin-left: 55px;
+}
+
+    
+
+    
+/*  styling for section menu */
+.sec {
+    padding-block: 4rem;
+}
+.specialMenu  > h1{
+    font-size: 2rem;
+
+}
+.specialMenu > h1 > span {
+    border-bottom: 3px solid #ff902a;
+}
+.menuGrid {
+    /* border: 2px solid blue; */
+    margin-top: 1.5rem;
+    display: grid;
+    /* grid-template-columns: 1fr 1fr 1fr; */
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+.menuCard {
+    background-color: #fff;
+    position: relative;
+    box-shadow: .2rem .2rem 25px #f1f1f1;
+    border-radius: 20px;
+    padding: 1rem;
+    /* width: 30%; */
+    height: 55vh;
+}
+.menuCard > img {
+    width: 100%;
+    height: 30vh;
+}
+.menuCard > span {
+    background-color: #fff;
+    padding: .2rem .6rem;
+    border: 4px solid #f1f1f1;
+    border-radius: 15px;
+    position: absolute;
+    font-size: 13px;
+    font-weight: 800;
+    top: 1.6rem;
+    left: 1.6rem;
+
+}
+
+.menuTitle, .menuDescp {
+    margin-top: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.menuTitle > h2 {
+    text-transform: capitalize;
+    font-size: 1.5rem;
+}
+.menuTitle > h6 {
+    font-size: 1.3rem;
+}
+.menuDescp > p {
+    width: 200px;
+}
+.menuDescp > span {
+    width: 30px;
+    height: 30px;
+    background-color: #ff902a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 100%;
+}
+.menuDescp > span > img {
+    width: 15px;
+}
+
+/* Responsive code */
+@media (min-width: 260px) and (max-width: 460px) {
+    .innerNav {
+        width: calc(100% - 40px);
+    }
+    /* code to show hamburger */
+    .hamburger{
+        display: block;
+        margin-right: 1rem;
+        font-size: 1.6rem;
+        color: #2f2105;
+        font-weight: 800;
+    }
+
+    .navRight {
+        display: none;
+        position: absolute;
+        width: 60%;
+        padding: 1.4rem 1rem;
+        top: 3.5rem;
+        right: 3px;
+        z-index: 1;
+        background-color: #98896b;
+        opacity: 0.8;
+        border-bottom: 4px solid #fff;
+        transform: translate(100%, 0);
+        transition: transform 0.5s cubic-bezier(0.77, 0.2, 0.05, 1);
+    }
+    .navItems {
+        flex-direction: column;
+        align-items: start;
+    }
+    .navItems > a {
+        color: #fff;
+        padding-bottom: 5px;
+        border-bottom: 2px solid #fff;
+    }
+    #toggle:checked +.navRight {
+        display: block;
+        transform: none;
+    }
+    .search{
+        margin-top: 1rem;
+    }
+    .hero{
+        width: calc(100% - 40px);
+        gap: 4rem;
+        flex-direction: column;
+    }
+    .cards > h1 {
+        margin-top: -165px;
+    }
+    
+    
+    .crd1 {
+        margin-right: 10px;
+    }
+    .btn_btn >h1 {
+        margin-top: 800px;
+    position: absolute;
+    left: 10px;
+        font-size: larger;
+    }
+    .cards {
+        
+        flex-direction: column;
+        align-items: center;
+        height: 135vh;
+        gap: 13.5rem;
+    }
+    .crd1{
+        height: 40vh;
+    }
+    .crd2{
+        height: 40vh;
+    }
+    .crd3 {
+        height: 40vh;
+    }
+    .Card > span {
+        position: absolute;
+        left: 5rem;
+    }
+    .Card2 >span {
+        position: absolute;
+        top: 285px;
+        left: 5.5rem;
+    }
+    .Card3 > span {
+        position: absolute;
+        top: 615px;
+        left: 84px;
+    }
+    .delivery {
+        flex-direction: column;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 4rem;
+    }
+    .about{
+        flex-direction: column;
+        width: 400px;
+    }
+    .img  > img {
+        position: absolute;
+        left: 80px;
+        height: 40vh;
+    }
+    .specialMenu {
+        flex-direction: column;
+    }
+    .About{
+        flex-direction: column-reverse;
+        width: 400px;
+    }
+    .text {
+        width: 400px;
+        height: 50vh;
+    }
+    
+    .card{
+        display: none;
+    }
+    .subscribe {
+        width: 400px;
+    
+    }
+    .email {
+     margin-right: 300px;
+     margin-left: 7px;
+    
+
+    }
+    .menuGrid {
+        display: flex;
+        flex-direction: column;
+    }
+
+}
